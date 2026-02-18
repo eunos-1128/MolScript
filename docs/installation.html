@@ -9,9 +9,10 @@
 <h1 align=center>Installation</h1>
 
 <ul>
-<li><a href="#package-managers">Installation via Package Managers (Recommended)</a>
+<li><a href="#package-managers">Installation via Package Managers</a>
   <ul>
   <li><a href="#conda">Using Conda</a>
+  <li><a href="#mamba">Using Mamba</a>
   <li><a href="#pixi">Using Pixi</a>
   </ul>
 <li><a href="#source">Installation from Source</a>
@@ -28,9 +29,9 @@
 </ul>
 
 <hr>
-<h2><a name="package-managers">Installation via Package Managers (Recommended)</a></h2>
+<h2><a name="package-managers">Installation via Package Managers</a></h2>
 
-For most users, installing MolScript via a package manager is the easiest and recommended method.
+For most users, installing MolScript via a package manager is the easiest method.
 
 <h3><a name="conda">Using Conda</a></h3>
 
@@ -51,6 +52,20 @@ To configure conda-forge as a priority channel:
 <code><blockquote>
 conda config --add channels conda-forge<br>
 conda config --set channel_priority strict
+</blockquote></code>
+
+<h3><a name="mamba">Using Mamba</a></h3>
+
+<a href="https://mamba.readthedocs.io/">Mamba</a> is a fast, drop-in replacement for conda. You can install MolScript using:
+
+<code><blockquote>
+mamba install -c conda-forge molscript
+</blockquote></code>
+
+Or, if you have conda-forge configured as a priority channel:
+
+<code><blockquote>
+mamba install molscript
 </blockquote></code>
 
 <h3><a name="pixi">Using Pixi</a></h3>

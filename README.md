@@ -33,6 +33,14 @@ MolScript is available on conda-forge and can be easily installed using:
 conda install -c conda-forge molscript
 ```
 
+### Using Mamba
+
+[Mamba](https://mamba.readthedocs.io/) is a fast, drop-in replacement for conda:
+
+```bash
+mamba install -c conda-forge molscript
+```
+
 ### Using Pixi
 
 [Pixi](https://pixi.sh/) is a modern, fast package manager that uses conda packages. To install MolScript globally:
